@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Mai Daraja Global Limited</title>
+    <meta name="description" content="Explore our portfolio of construction, real estate, and interior design projects across West Africa. View completed projects and case studies.">
+    
+    <!-- Added Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Added Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Updated AOS Animation Library to correct version -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759206036/IMG-20250924-WA0117_lzukmh.jpg" type="image/x-icon">
+    
+    <!-- Link CSS Files -->
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Updated Tailwind Config with font families -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#264B73',
+                        'accent-orange': '#F28C28',
+                        'secondary-blue': '#3B82C4',
+                        'success-green': '#10B981',
+                        'warning-red': '#EF4444',
+                        'bg-gray': '#F8FAFC',
+                        'text-primary': '#1E293B',
+                        'text-secondary': '#64748B'
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+</head>
+<body class="bg-bg-gray text-text-primary font-body">
+    <!-- Updated header with image logo and Remix icons -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-lg transition-all duration-300" id="header">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Updated logo to use image instead of icon and made it clickable to homepage -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759286254/228064-removebg-preview_toxuzv.png" alt="Mai Daraja Global Limited" class="h-12 w-12">
+                    <div>
+                        <h1 class="text-xl font-heading font-bold text-primary-blue">Mai Daraja Global</h1>
+                        <p class="text-xs text-text-secondary">Innovations & Excellence</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-text-primary hover:text-accent-orange transition-colors">Home</a>
+                    <a href="about.html" class="text-text-primary hover:text-accent-orange transition-colors">About</a>
+                    <a href="services.html" class="text-text-primary hover:text-accent-orange transition-colors">Services</a>
+                    <a href="projects.html" class="text-primary-blue font-medium hover:text-accent-orange transition-colors">Projects</a>
+                    <a href="contact.html" class="text-text-primary hover:text-accent-orange transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="contact.html" class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-600 transition-colors">
+                        Get Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-primary-blue" id="mobile-menu-btn">
+                    <i class="ri-menu-line text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="lg:hidden bg-white border-t hidden" id="mobile-menu">
+            <div class="container mx-auto px-4 py-4">
+                <nav class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-text-primary">Home</a>
+                    <a href="about.html" class="text-text-primary">About</a>
+                    <a href="services.html" class="text-text-primary">Services</a>
+                    <a href="projects.html" class="text-primary-blue font-medium">Projects</a>
+                    <a href="contact.html" class="text-text-primary">Contact</a>
+                    <a href="contact.html" class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium text-center">
+                        Get Quote
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <!-- Hero Banner (Project Page) -->
+<section 
+  class="relative min-h-[60vh] flex items-center justify-center bg-cover bg-center bg-no-repeat text-white"
+  style="background-image: url('https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205971/testimonials-bg_vrzubd.jpg');"
+>
+  <div class="absolute inset-0 bg-black/50"></div> <!-- dark overlay -->
+
+  <div class="relative z-10 container mx-auto px-4 text-center">
+    <nav class="mb-6" data-aos="fade-up" data-aos-duration="1000">
+      <a href="index.html" class="text-gray-300 hover:text-white">Home</a> 
+      <i class="ri-arrow-right-s-line mx-2"></i> 
+      <span class="text-accent-orange">Projects</span>
+    </nav>
+    <h1 class="text-4xl md:text-6xl font-heading font-bold mb-4" data-aos="fade-up" data-aos-duration="2000">
+      Our Completed and Ongoing Projects
+    </h1>
+    <p class="text-xl md:text-2xl text-gray-200" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+      Delivering quality and excellence across every milestone
+    </p>
+  </div>
+</section>
+
+
+    <!-- Project Statistics -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-duration="2000">
+                    <div class="text-4xl font-heading font-bold text-primary-blue mb-2">150+</div>
+                    <div class="text-text-secondary">Projects Completed</div>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="100" data-aos-duration="2000">
+                    <div class="text-4xl font-heading font-bold text-accent-orange mb-2">25</div>
+                    <div class="text-text-secondary">Current Projects</div>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                    <div class="text-4xl font-heading font-bold text-secondary-blue mb-2">500K+</div>
+                    <div class="text-text-secondary">Sq Ft Built</div>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="300" data-aos-duration="2000">
+                    <div class="text-4xl font-heading font-bold text-success-green mb-2">98%</div>
+                    <div class="text-text-secondary">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Filters -->
+    <section class="py-12 bg-bg-gray">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4" data-aos="fade-up" data-aos-duration="2000">
+                <button class="filter-btn bg-primary-blue text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-800 transition-colors active" data-filter="all">All Projects</button>
+                <button class="filter-btn bg-white text-primary-blue px-6 py-3 rounded-lg font-medium hover:bg-primary-blue hover:text-white transition-colors" data-filter="construction">General Contract</button>
+                <button class="filter-btn bg-white text-primary-blue px-6 py-3 rounded-lg font-medium hover:bg-primary-blue hover:text-white transition-colors" data-filter="real-estate">Real Estate</button>
+                <button class="filter-btn bg-white text-primary-blue px-6 py-3 rounded-lg font-medium hover:bg-primary-blue hover:text-white transition-colors" data-filter="interior">Interior Design</button>
+                <button class="filter-btn bg-white text-primary-blue px-6 py-3 rounded-lg font-medium hover:bg-primary-blue hover:text-white transition-colors" data-filter="2024">2024</button>
+                <button class="filter-btn bg-white text-primary-blue px-6 py-3 rounded-lg font-medium hover:bg-primary-blue hover:text-white transition-colors" data-filter="2023">2023</button>
+            </div>
+        </div>
+    </section>
+
+  <!-- Project Gallery -->
+<section class="project-gallery">
+  <div class="container">
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Project 1 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="construction" data-year="2024">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205959/hillcrest1_ntz5rb.jpg" alt="Commercial Complex Lagos" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project1')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-primary-blue text-white px-3 py-1 rounded-full text-sm font-semibold">General Contract</span>
+            <span class="text-success-green font-bold text-lg">₦2.5B</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Commercial Complex Lagos</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Victoria Island, Lagos, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Modern 5-story commercial complex featuring retail spaces, office suites, and underground parking. LEED certified with sustainable design elements.
+          </p>
+          <div class="space-y-2 mb-4">
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Project Duration:</span>
+              <span class="font-semibold">18 months</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Total Area:</span>
+              <span class="font-semibold">25,000 sq ft</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Completion:</span>
+              <span class="font-semibold">March 2024</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-success-green rounded-full flex items-center justify-center">
+                <i class="ri-check-line text-white text-sm"></i>
+              </div>
+              <span class="text-sm font-semibold text-success-green">Completed</span>
+            </div>
+            <span class="text-sm text-text-secondary">2024</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="real-estate" data-year="2024">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205959/rome1_ipnjgy.jpg" alt="Luxury Residential Estate" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project2')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-accent-orange text-white px-3 py-1 rounded-full text-sm font-semibold">Real Estate</span>
+            <span class="text-success-green font-bold text-lg">₦8.2B</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Luxury Residential Estate</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Maitama District, Abuja, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Premium gated community with 50 luxury units, clubhouse, swimming pool, and 24/7 security. Modern amenities with traditional Nigerian architectural elements.
+          </p>
+          <div class="space-y-2 mb-4">
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Units Available:</span>
+              <span class="font-semibold">12 remaining</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Unit Size:</span>
+              <span class="font-semibold">3,500-5,000 sq ft</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Expected ROI:</span>
+              <span class="font-semibold text-success-green">25% annually</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-secondary-blue rounded-full flex items-center justify-center">
+                <i class="ri-time-line text-white text-sm"></i>
+              </div>
+              <span class="text-sm font-semibold text-secondary-blue">In Progress</span>
+            </div>
+            <span class="text-sm text-text-secondary">2024</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="interior" data-year="2024">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205969/elmvilla1_h4v0wy.jpg" alt="Boutique Hotel Interior" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project3')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-secondary-blue text-white px-3 py-1 rounded-full text-sm font-semibold">Interior Design</span>
+            <span class="text-success-green font-bold text-lg">₦1.8B</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Boutique Hotel Interior</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Garki District, Abuja, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Contemporary African-inspired interior design for 80-room luxury hotel. Features local artworks, custom furniture, and sustainable materials.
+          </p>
+          <div class="space-y-2 mb-4">
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Rooms Designed:</span>
+              <span class="font-semibold">80 rooms + common areas</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Design Style:</span>
+              <span class="font-semibold">Contemporary African</span>
+            </div>
+            <div class="flex justify-between text-sm">
+              <span class="text-text-secondary">Client Rating:</span>
+              <span class="font-semibold text-accent-orange">★★★★★ 5.0</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-4 border-t border-gray-200">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 bg-success-green rounded-full flex items-center justify-center">
+                <i class="ri-check-line text-white text-sm"></i>
+              </div>
+              <span class="text-sm font-semibold text-success-green">Completed</span>
+            </div>
+            <span class="text-sm text-text-secondary">2024</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="construction" data-year="2023">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205969/hasiya1_kuhwtl.jpg" alt="Hasiyah Mall" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project4')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-primary-blue text-white px-3 py-1 rounded-full text-sm font-semibold">General Contract</span>
+            <span class="text-success-green font-bold text-lg">₦3.6B</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Hasiyah Mall</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Kano, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Large-scale shopping mall with international retail outlets, food court, and cinema complex. Designed for urban retail lifestyle.
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="real-estate" data-year="2023">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205969/zamzam1_gx5otq.jpg" alt="Zamzam Estate" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project5')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-accent-orange text-white px-3 py-1 rounded-full text-sm font-semibold">Real Estate</span>
+            <span class="text-success-green font-bold text-lg">₦6.5B</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Zamzam Estate</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Kaduna, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Mid-size residential estate featuring 120 units with modern designs, playgrounds, and community hall.
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300" data-category="interior" data-year="2022">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205959/services-2_op1chk.jpg" alt="Corporate Office Interiors" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-4 left-4 right-4">
+              <button class="w-full bg-white text-primary-blue py-2 px-4 rounded-lg font-semibold hover:bg-accent-orange hover:text-white transition-colors" onclick="openProjectModal('project6')">
+                View Full Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-3">
+            <span class="bg-secondary-blue text-white px-3 py-1 rounded-full text-sm font-semibold">Interior Design</span>
+            <span class="text-success-green font-bold text-lg">₦900M</span>
+          </div>
+          <h3 class="text-xl font-heading font-bold text-primary-blue mb-2">Corporate Office Interiors</h3>
+          <p class="text-accent-orange font-semibold mb-2 flex items-center gap-1">
+            <i class="ri-map-pin-line"></i>
+            Lagos, Nigeria
+          </p>
+          <p class="text-text-secondary mb-4 leading-relaxed">
+            Sleek and functional office spaces designed for productivity and aesthetics with custom furniture and energy-efficient lighting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeProjectModal()">&times;</span>
+            <div id="modalContent">
+                <!-- Modal content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Updated footer with image logo and Remix icons -->
+    <footer class="bg-primary-blue text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759206036/IMG-20250924-WA0117_lzukmh.jpg" alt="Mai Daraja Global Limited" class="h-10 w-10 rounded-full">
+                        <div>
+                            <h3 class="text-xl font-heading font-bold">Mai Daraja Global</h3>
+                            <p class="text-sm text-gray-300">Building Excellence</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Leading construction, real estate, and interior design company delivering premium projects across West Africa.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-twitter-x-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-lg font-heading font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">General Contract</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Real Estate</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Interior Design</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-lg font-heading font-bold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="projects.html" class="text-gray-300 hover:text-white transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-lg font-heading font-bold mb-4">Contact</h4>
+                    <p class="text-gray-300 mb-4">Email: maidarajaglobal@gmail.com</p>
+                    <p class="text-gray-300 mb-4">Phone: +234 814 651 0962</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mai Daraja Global Innovations. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Updated Scripts with correct AOS version and file paths -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/utils.js"></script>
+    
+    <!-- Added AOS initialization -->
+    <script>
+        // Initialize AOS
+        AOS.init();
+    </script>
+</body>
+</html>

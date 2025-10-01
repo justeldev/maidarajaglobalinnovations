@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Mai Daraja Global Limited</title>
+    <meta name="description" content="Contact Mai Daraja Global Limited for construction, real estate, and interior design services. Multiple contact options and office locations across Nigeria.">
+    
+    <!-- Added Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Added Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Updated AOS Animation Library to correct version -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759206036/IMG-20250924-WA0117_lzukmh.jpg" type="image/x-icon">
+    
+    <!-- Link CSS Files -->
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/animations.css">
+    
+    
+    <!-- Updated Tailwind Config with font families -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#264B73',
+                        'accent-orange': '#F28C28',
+                        'secondary-blue': '#3B82C4',
+                        'success-green': '#10B981',
+                        'warning-red': '#EF4444',
+                        'bg-gray': '#F8FAFC',
+                        'text-primary': '#1E293B',
+                        'text-secondary': '#64748B'
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+</head>
+<body class="bg-bg-gray text-text-primary font-body">
+    <!-- Updated header with image logo and Remix icons -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-lg transition-all duration-300" id="header">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Updated logo to use image instead of icon and made it clickable -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759286254/228064-removebg-preview_toxuzv.png" alt="Mai Daraja Global Limited" class="h-12 w-12">
+                    <div>
+                        <h1 class="text-xl font-heading font-bold text-primary-blue">Mai Daraja Global</h1>
+                        <p class="text-xs text-text-secondary">Innovations & Excellence</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-text-primary hover:text-accent-orange transition-colors">Home</a>
+                    <a href="about.html" class="text-text-primary hover:text-accent-orange transition-colors">About</a>
+                    <a href="services.html" class="text-text-primary hover:text-accent-orange transition-colors">Services</a>
+                    <a href="projects.html" class="text-text-primary hover:text-accent-orange transition-colors">Projects</a>
+                    <a href="contact.html" class="text-primary-blue font-medium hover:text-accent-orange transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="contact.html" class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-600 transition-colors">
+                        Get Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-primary-blue" id="mobile-menu-btn">
+                    <i class="ri-menu-line text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="lg:hidden bg-white border-t hidden" id="mobile-menu">
+            <div class="container mx-auto px-4 py-4">
+                <nav class="flex flex-col space-y-4">
+                    <a href="index.html" class="text-text-primary">Home</a>
+                    <a href="about.html" class="text-text-primary">About</a>
+                    <a href="services.html" class="text-text-primary">Services</a>
+                    <a href="projects.html" class="text-text-primary">Projects</a>
+                    <a href="contact.html" class="text-primary-blue font-medium">Contact</a>
+                    <a href="contact.html" class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium text-center">
+                        Get Quote
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+   <!-- Hero Banner (Contact Page) -->
+<section 
+  class="relative min-h-[60vh] flex items-center justify-center bg-cover bg-center bg-no-repeat text-white"
+  style="background-image: url('https://res.cloudinary.com/dr83qj6bf/image/upload/v1759205959/service-3_uko9bw.jpg');"
+>
+  <div class="absolute inset-0 bg-black/50"></div> <!-- dark overlay -->
+
+  <div class="relative z-10 container mx-auto px-4 text-center">
+    <nav class="mb-6" data-aos="fade-up" data-aos-duration="1000">
+      <a href="index.html" class="text-gray-300 hover:text-white">Home</a> 
+      <i class="ri-arrow-right-s-line mx-2"></i> 
+      <span class="text-accent-orange">Contact Us</span>
+    </nav>
+    <h1 class="text-4xl md:text-6xl font-heading font-bold mb-4" data-aos="fade-up" data-aos-duration="2000">
+      Get in Touch With Us
+    </h1>
+    <p class="text-xl md:text-2xl text-gray-200" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+      We’re here to answer your questions and start your next project
+    </p>
+  </div>
+</section>
+
+    <!-- Updated Contact Methods section with proper styling -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-duration="2000">
+                    <div class="w-16 h-16 bg-primary-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-phone-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-primary-blue mb-4">Phone</h3>
+                    <p class="text-text-secondary mb-2">Main: +234 814 651 0962</p>
+                    <p class="text-text-secondary mb-2">Construction: +234 814 651 0962</p>
+                    <p class="text-text-secondary">Real Estate: +234 814 651 0962</p>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="100" data-aos-duration="2000">
+                    <div class="w-16 h-16 bg-accent-orange rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-mail-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-primary-blue mb-4">Email</h3>
+                    <p class="text-text-secondary mb-2">General: maidarajaglobal@gmail.com</p>
+                    <p class="text-text-secondary mb-2">Projects: projects@maidarajaglobalinnovations.com</p>
+                    <p class="text-text-secondary">Sales: sales@maidarajaglobalinnovations.com</p>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                    <div class="w-16 h-16 bg-secondary-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-map-pin-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-primary-blue mb-4">Office</h3>
+                    <p class="text-text-secondary mb-2">No. 45 Likemind Quarters Bwari Abuja</p>
+                    <p class="text-text-secondary mb-2">Abuja, Nigeria</p>
+                    <p class="text-text-secondary">Mon-Fri: 8AM-6PM</p>
+                </div>
+                <div class="text-center bg-bg-gray rounded-2xl p-8 hover:shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="300" data-aos-duration="2000">
+                    <div class="w-16 h-16 bg-success-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-customer-service-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-primary-blue mb-4">Emergency</h3>
+                    <p class="text-text-secondary mb-2">24/7 Support: +234 814 651 0962</p>
+                    <p class="text-text-secondary mb-2">For urgent project matters</p>
+                    <p class="text-text-secondary">Response within 2 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Quick Quote Section with better styling and Nigeria focus -->
+    <section class="py-20 bg-gradient-to-br from-primary-blue to-secondary-blue text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up" data-aos-duration="2000">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Need a Quick Quote?</h2>
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto">
+                    Get an instant estimate for your project across Nigeria - Abuja, Lagos, Port Harcourt, and beyond
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="200" data-aos-duration="2000">
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center hover:bg-white/20 transition-all duration-300">
+                    <div class="w-16 h-16 bg-accent-orange rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-hammer-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold mb-4">Construction Quote</h3>
+                    <p class="text-gray-200 mb-6">Residential & commercial construction projects</p>
+                    <a href="https://wa.me/2348146510962?text=Hello! I need a construction quote for my project in Nigeria." 
+                       class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-600 transition-colors inline-flex items-center gap-2">
+                        <i class="ri-whatsapp-line"></i>
+                        Get Quote via WhatsApp
+                    </a>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center hover:bg-white/20 transition-all duration-300">
+                    <div class="w-16 h-16 bg-success-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-building-2-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold mb-4">Real Estate Consultation</h3>
+                    <p class="text-gray-200 mb-6">Property development & investment opportunities</p>
+                    <a href="https://wa.me/2348146510962?text=Hello! I'm interested in real estate consultation services in Nigeria." 
+                       class="bg-success-green text-white px-6 py-3 rounded-lg font-medium hover:bg-green-600 transition-colors inline-flex items-center gap-2">
+                        <i class="ri-whatsapp-line"></i>
+                        Consult via WhatsApp
+                    </a>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center hover:bg-white/20 transition-all duration-300">
+                    <div class="w-16 h-16 bg-secondary-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-palette-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold mb-4">Design Consultation</h3>
+                    <p class="text-gray-200 mb-6">Interior design & space planning services</p>
+                    <a href="https://wa.me/2348146510962?text=Hello! I need interior design consultation for my space in Nigeria." 
+                       class="bg-secondary-blue text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition-colors inline-flex items-center gap-2">
+                        <i class="ri-whatsapp-line"></i>
+                        Design via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated Contact Form section with proper styling -->
+    <section class="py-20 bg-bg-gray">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12" data-aos="fade-up" data-aos-duration="2000">
+                    <h2 class="text-4xl font-heading font-bold text-primary-blue mb-4">Start Your Project</h2>
+                    <p class="text-xl text-text-secondary">Tell us about your project and we'll get back to you within 24 hours</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg p-8" data-aos="fade-up" data-aos-duration="2000">
+                    <form id="contactForm" class="space-y-6">
+                        <!-- Step 1: Contact Information -->
+                        <div class="form-step active" data-step="1">
+                            <h3 class="text-2xl font-heading font-bold text-primary-blue mb-6">Contact Information</h3>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="firstName" class="block text-sm font-medium text-text-primary mb-2">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="lastName" class="block text-sm font-medium text-text-primary mb-2">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                                </div>
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-text-primary mb-2">Email *</label>
+                                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-text-primary mb-2">Phone *</label>
+                                    <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="company" class="block text-sm font-medium text-text-primary mb-2">Company/Organization</label>
+                                <input type="text" id="company" name="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent">
+                            </div>
+                            <div class="flex justify-end">
+                                <button type="button" class="bg-primary-blue text-white px-8 py-3 rounded-lg font-medium hover:bg-blue-800 transition-colors mt-2" onclick="nextStep()">Next</button>
+                            </div>
+                        </div>
+
+                        <!-- Additional form steps would continue here with proper styling -->
+                        
+                        <!-- Form Progress -->
+                        <div class="mt-8">
+                            <div class="w-full bg-gray-200 rounded-full h-2 mb-4">
+                                <div class="bg-primary-blue h-2 rounded-full transition-all duration-300" style="width: 25%" id="progressBar"></div>
+                            </div>
+                            <div class="flex justify-between text-sm text-text-secondary">
+                                <span class="font-medium text-primary-blue">Step 1 of 4</span>
+                                <span>Contact Information</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Map Section with better styling and Nigeria location -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12" data-aos="fade-up" data-aos-duration="2000">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold text-primary-blue mb-4">Visit Our Office</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Located in the heart of Abuja, Nigeria - easily accessible from all major areas
+                </p>
+            </div>
+            
+            <div class="max-w-5xl mx-auto" data-aos="fade-up" data-aos-duration="2000">
+                <div class="bg-bg-gray rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative h-96 md:h-[500px]">
+                        <img src="/placeholder.svg?height=500&width=800" 
+                             alt="Mai Daraja Global Office Location - Abuja, Nigeria" 
+                             class="w-full h-full object-cover">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+                        
+                        <div class="absolute bottom-0 left-0 right-0 p-8">
+                            <div class="bg-white/95 backdrop-blur-sm rounded-xl p-6 max-w-md">
+                                <h3 class="text-2xl font-heading font-bold text-primary-blue mb-2">Mai Daraja Global Innovations</h3>
+                                <div class="space-y-2 text-text-secondary mb-4">
+                                    <p class="flex items-center gap-2">
+                                        <i class="ri-map-pin-line text-accent-orange"></i>
+                                        No. 45 Likemind Quarters Bwari Abuja
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                        <i class="ri-building-line text-accent-orange"></i>
+                                        Abuja, Nigeria
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                        <i class="ri-time-line text-accent-orange"></i>
+                                        Mon-Fri: 8:00 AM - 6:00 PM
+                                    </p>
+                                    <p class="flex items-center gap-2">
+                                        <i class="ri-phone-line text-accent-orange"></i>
+                                       +234 814 651 0962
+                                    </p>
+                                </div>
+                                <div class="flex gap-3">
+                                    <a href="https://maps.google.com/?q=Likemind+Quarters+Bwari+Abuja+Nigeria" 
+                                       target="_blank"
+                                       class="bg-primary-blue text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-800 transition-colors inline-flex items-center gap-2">
+                                        <i class="ri-navigation-line"></i>
+                                        Get Directions
+                                    </a>
+                                    <a href="https://wa.me/2348146510962?text=Hello! I'd like to schedule a visit to your Abuja office." 
+                                       class="bg-success-green text-white px-4 py-2 rounded-lg font-medium hover:bg-green-600 transition-colors inline-flex items-center gap-2">
+                                        <i class="ri-whatsapp-line"></i>
+                                        Schedule Visit
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated footer with image logo and Remix icons -->
+    <footer class="bg-primary-blue text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div data-aos="fade-right" data-aos-duration="2000">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="https://res.cloudinary.com/dr83qj6bf/image/upload/v1759206036/IMG-20250924-WA0117_lzukmh.jpg" alt="Mai Daraja Global Limited" class="h-10 w-10">
+                        <div>
+                            <h3 class="text-xl font-heading font-bold">Mai Daraja Global</h3>
+                            <p class="text-sm text-gray-300">Building Excellence</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Leading construction, real estate, and interior design company delivering premium projects across Nigeria.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-twitter-x-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-accent-orange rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-xl font-heading font-bold mb-6">Services</h4>
+                    <ul class="space-y-4">
+                        <li><a href="services.html" class="text-gray-300 hover:text-accent-orange transition-colors">General Contract</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-accent-orange transition-colors">Real Estate</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-accent-orange transition-colors">Interior Design</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-xl font-heading font-bold mb-6">Company</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html" class="text-gray-300 hover:text-accent-orange transition-colors">About Us</a></li>
+                        <li><a href="projects.html" class="text-gray-300 hover:text-accent-orange transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-accent-orange transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div data-aos="fade-up" data-aos-duration="2000">
+                    <h4 class="text-xl font-heading font-bold mb-6">Contact</h4>
+                    <p class="text-gray-300 hover:text-accent-orange transition-colors mb-4">Email: maidarajaglobal@gmail.com</p>
+                    <p class="text-gray-300 hover:text-accent-orange transition-colors mb-4">Phone: +234 814 651 0962</p>
+                    <a href="contact.html" class="bg-accent-orange text-white px-6 py-3 rounded-lg font-medium hover:bg-orange-600 transition-colors">
+                        Get Quote
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mai Daraja Global Innovations Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Updated Scripts with correct AOS version and file paths -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/utils.js"></script>
+    
+    <!-- Added AOS initialization -->
+    <script>
+        // Initialize AOS
+        AOS.init();
+    </script>
+</body>
+</html>
